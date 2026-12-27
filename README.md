@@ -13,6 +13,7 @@ A lightweight, zero-dependency Bash script to analyze and display key performanc
 - **Memory Usage:** Total, used, and available memory in MB along with exact percentages.
 - **Disk Usage:** Aggregated physical/virtual storage usage in GB (automatically excludes `tmpfs`, `devtmpfs`, `squashfs`, and `overlay` mounts).
 - **Top Processes:** Displays the top 5 most resource-intensive processes sorted by **CPU usage** and **Memory usage**.
+``https://roadmap.sh/projects/server-stats``
 
 ---
 
@@ -105,3 +106,4 @@ Tested on major Linux distributions with `bash` 4.0+ and standard GNU utilities 
 
 This project is open-source and available under the [MIT License](LICENSE).
 
+https://roadmap.sh/projects/server-stats
